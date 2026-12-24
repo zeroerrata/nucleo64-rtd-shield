@@ -1,0 +1,82 @@
+net,class,target,kind,side,x_mm,y_mm,size_mm
++3V3,power / ground,J1.4,through-hole pad,F,112.37,80.02,1.7
++5V,power / ground,J1.5,through-hole pad,F,112.37,82.56,1.7
+GND,power / ground,H901.1,through-hole pad,F,145.39,110.4,6.4
+/RESET,critical,J4.1,through-hole pad,F,160.63,90.18,1.7
+/SCLK,critical,J3.2,through-hole pad,F,160.63,73.42,1.7
++3.3VA,signal,D901.1,component pad,F,93.4,82.0,0.95
+/ADC A/AIN0,signal,R304.2,component pad,F,136.2,100.637,0.425
+/ADC A/AIN1,signal,R303.2,component pad,F,133.8,100.637,0.425
+/ADC A/AIN10,signal,R102.2,component pad,F,95.0,100.637,0.425
+/ADC A/AIN11,signal,D103.3,component pad,F,92.6,93.737,0.6
+/ADC A/AIN2,signal,R302.2,component pad,F,131.4,100.637,0.425
+/ADC A/AIN3,signal,D303.3,component pad,F,129.0,93.737,0.6
+/ADC A/AIN4,signal,C204.1,component pad,F,124.205,96.4,0.425
+/ADC A/AIN5,signal,C203.1,component pad,F,121.805,98.2,0.425
+/ADC A/AIN6,signal,C202.1,component pad,F,119.405,96.4,0.425
+/ADC A/AIN7,signal,D203.3,component pad,F,117.0,93.737,0.6
+/ADC A/AIN8,signal,R104.2,component pad,F,99.8,100.637,0.425
+/ADC A/AIN9,signal,C103.1,component pad,F,97.405,98.2,0.425
+/ADC B/AIN0,signal,R604.2,component pad,F,181.5,100.637,0.425
+/ADC B/AIN1,signal,R603.2,component pad,F,179.2,100.637,0.425
+/ADC B/AIN10,signal,R402.2,component pad,F,143.4,100.637,0.425
+/ADC B/AIN11,signal,D403.3,component pad,F,141.0,93.737,0.6
+/ADC B/AIN2,signal,R602.2,component pad,F,176.9,100.637,0.425
+/ADC B/AIN3,signal,D603.3,component pad,F,174.6,93.737,0.6
+/ADC B/AIN4,signal,R504.2,component pad,F,170.0,100.637,0.425
+/ADC B/AIN5,signal,R503.2,component pad,F,167.7,100.637,0.425
+/ADC B/AIN6,signal,R502.2,component pad,F,165.4,100.637,0.425
+/ADC B/AIN7,signal,D503.3,component pad,F,163.18,93.737,0.6
+/ADC B/AIN8,signal,R404.2,component pad,F,148.2,100.637,0.425
+/ADC B/AIN9,signal,R403.2,component pad,F,145.8,100.637,0.425
+/CH1/F+,signal,J101.1,through-hole pad,F,92.15,116.9,2.2
+/CH1/F-,signal,J101.4,through-hole pad,F,102.65,116.9,2.2
+/CH1/S+,signal,J101.2,through-hole pad,F,95.65,116.9,2.2
+/CH1/S-,signal,J101.3,through-hole pad,F,99.15,116.9,2.2
+/CH2/F+,signal,J201.1,through-hole pad,F,108.15,116.9,2.2
+/CH2/F-,signal,J201.4,through-hole pad,F,118.65,116.9,2.2
+/CH2/S+,signal,J201.2,through-hole pad,F,111.65,116.9,2.2
+/CH2/S-,signal,J201.3,through-hole pad,F,115.15,116.9,2.2
+/CH3/F+,signal,J301.1,through-hole pad,F,124.15,116.9,2.2
+/CH3/F-,signal,J301.4,through-hole pad,F,134.65,116.9,2.2
+/CH3/S+,signal,J301.2,through-hole pad,F,127.65,116.9,2.2
+/CH3/S-,signal,J301.3,through-hole pad,F,131.15,116.9,2.2
+/CH4/F+,signal,J401.1,through-hole pad,F,140.15,116.9,2.2
+/CH4/F-,signal,J401.4,through-hole pad,F,150.65,116.9,2.2
+/CH4/S+,signal,J401.2,through-hole pad,F,143.65,116.9,2.2
+/CH4/S-,signal,J401.3,through-hole pad,F,147.15,116.9,2.2
+/CH5/F+,signal,J501.1,through-hole pad,F,156.15,116.9,2.2
+/CH5/F-,signal,J501.4,through-hole pad,F,166.65,116.9,2.2
+/CH5/S+,signal,J501.2,through-hole pad,F,159.65,116.9,2.2
+/CH5/S-,signal,J501.3,through-hole pad,F,163.15,116.9,2.2
+/CH6/F+,signal,J601.1,through-hole pad,F,172.15,116.9,2.2
+/CH6/F-,signal,J601.4,through-hole pad,F,182.65,116.9,2.2
+/CH6/S+,signal,J601.2,through-hole pad,F,175.65,116.9,2.2
+/CH6/S-,signal,J601.3,through-hole pad,F,179.15,116.9,2.2
+/CS_A,signal,J3.5,through-hole pad,F,160.63,81.04,1.7
+/CS_B,signal,J3.6,through-hole pad,F,160.63,83.58,1.7
+/DRDY_A,signal,R1005.1,component pad,F,155.775,102.88,0.425
+/DRDY_B,signal,R1006.1,component pad,F,155.775,100.34,0.425
+/FLT1,signal,J2.1,through-hole pad,F,112.37,95.26,1.7
+/FLT2,signal,J2.2,through-hole pad,F,112.37,97.8,1.7
+/FLT3,signal,J2.3,through-hole pad,F,112.37,100.34,1.7
+/FLT4,signal,J4.4,through-hole pad,F,160.63,97.8,1.7
+/FLT5,signal,J4.3,through-hole pad,F,160.63,95.26,1.7
+/FLT6,signal,J4.2,through-hole pad,F,160.63,92.72,1.7
+/Host connectors/DRDY_A_D2,signal,J4.6,through-hole pad,F,160.63,102.88,1.7
+/Host connectors/DRDY_B_D3,signal,J4.5,through-hole pad,F,160.63,100.34,1.7
+/MISO,signal,J3.3,through-hole pad,F,160.63,75.96,1.7
+/MOSI,signal,J3.4,through-hole pad,F,160.63,78.5,1.7
+/REF_A,signal,D701.3,component pad,F,120.2,82.562,0.6
+/REF_B,signal,D801.3,component pad,F,167.2,82.562,0.6
+/START,signal,J3.7,through-hole pad,F,160.63,86.12,1.7
+Net-(D104-A),signal,R106.2,component pad,F,98.9,107.825,0.425
+Net-(D204-A),signal,R206.2,component pad,F,114.2,107.825,0.425
+Net-(D304-A),signal,R306.2,component pad,F,129.4,107.825,0.425
+Net-(D404-A),signal,R406.2,component pad,F,152.85,107.825,0.425
+Net-(D504-A),signal,R506.2,component pad,F,162.2,107.825,0.425
+Net-(D604-A),signal,R606.2,component pad,F,179.2,107.325,0.425
+Net-(D902-A),signal,R901.2,component pad,F,107.812,68.6,0.425
+Net-(U1-REFOUT),signal,C702.1,component pad,F,121.775,80.7,0.425
+Net-(U2-REFOUT),signal,C802.1,component pad,F,168.775,80.7,0.425
+Net-(U3-EN),signal,U3.1,component pad,F,103.737,80.95,0.6

@@ -1,0 +1,54 @@
+(version 1)
+# Fab minimums live in Board Setup > Constraints (JLCPCB standard + margin). These rules add intent.
+
+# --- power: never thinner than 0.3 mm, except a short neck-down into fine-pitch pads
+(rule "power_min_width"
+  (condition "A.NetClass == 'Power'")
+  (constraint track_width (min 0.3mm) (opt 0.5mm)))
+(rule "power_neckdown_at_fine_pads"
+  (condition "A.NetClass == 'Power' && A.intersectsCourtyard('U*')")
+  (constraint track_width (min 0.2mm)))
+
+# --- high voltage (> 30 V): 0.6 mm on outer layers (IPC-2221B B2, 51-100 V), 0.3 mm inner
+(rule "hv_clearance_outer"
+  (layer outer)
+  (condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+  (constraint clearance (min 0.6mm)))
+(rule "hv_clearance_inner"
+  (layer inner)
+  (condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+  (constraint clearance (min 0.3mm)))
+
+# --- USB 2.0 pairs: few vias, tight intra-pair skew
+(rule "usb_via_budget"
+  (condition "A.NetClass == 'USB90'")
+  (constraint via_count (max 2)))
+(rule "usb_skew"
+  (condition "A.NetClass == 'USB90'")
+  (constraint skew (max 0.5mm) (within_diff_pairs)))
+
+# --- RF 50 ohm: outer layer only, no vias, keep other copper away
+(rule "rf_no_vias"
+  (condition "A.NetClass == 'RF50'")
+  (constraint via_count (max 0)))
+(rule "rf_outer_only"
+  (layer inner)
+  (condition "A.NetClass == 'RF50'")
+  (constraint disallow track))
+(rule "rf_clearance"
+  (condition "A.NetClass == 'RF50' && B.NetClass != 'RF50'")
+  (constraint clearance (min 0.3mm)))
+
+# --- mechanical: copper keeps away from NPTH (screw heads, bosses)
+(rule "npth_to_copper"
+  (condition "A.Pad_Type == 'NPTH, mechanical'")
+  (constraint hole_clearance (min 0.4mm)))
+
+# --- fine-pitch: allow 0.127 mm only inside courtyards of ICs (neck-down for QFN/BGA escape)
+(rule "fanout_width"
+  (condition "A.Type == 'Track' && A.intersectsCourtyard('U*')")
+  (constraint track_width (min 0.127mm)))
+
+(rule "usb_2l_note"
+  (condition "A.NetClass == 'USB90'")
+  (constraint track_width (min 0.25mm)))
