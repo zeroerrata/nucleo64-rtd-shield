@@ -81,8 +81,8 @@ Predictions from the design data, not measurements. No board of this revision ha
 
 ## Verification
 
-- electrical rules check: 0 errors, 3 warnings
-- design rules check: 0 errors, 8 warnings, 0 unconnected, 0 schematic-to-board differences
+- electrical rules check: 0 violations
+- design rules check: 0 violations, 0 unconnected, 0 schematic-to-board differences
 - Circuit simulations with part tolerances: see analysis/spice
 - ESD paths, 24 V on every sensor pin, voltage drop and thermal estimates: see analysis/
 - Every result is a prediction from design data; the board has not been measured unless stated.
@@ -102,7 +102,6 @@ Found by the design review of this release; boards built from these files carry 
 - D3 (data ready of the second converter) is also the SWO trace pin of the Nucleo: switch SWO off.
 - Set the two chip-select pins to the lowest output speed.
 - The release text on the back runs over the board edge: its end, with the revision number, will not be printed.
-- The warnings of the two rule checks say only that the project library was not registered on the checking computer.
 - Two of the protection diodes sit 5 and 11 mm from their terminal.
 - Only one of the Nucleo's mounting holes is used; two more holes sit in the overhangs.
 
